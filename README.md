@@ -36,7 +36,7 @@ Select your OS below to get started with the specific setup guide:
 ## 📺 About the Author
 
 **Created by Ibrahim Memon**  
-**Channel**: [Code with I.T](https://www.youtube.com/@CodewithIT)
+**Channel**: [Code with I.T](https://www.youtube.com/@codewithi.t)
 
 If you found this guide helpful, please **Star ⭐ this repository** and subscribe to the channel!
 

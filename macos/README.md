@@ -108,4 +108,4 @@ Using Claude Code with Bonsai CLI is one of the best free methods to experience 
 ---
 **Happy Coding! 🚀🤖**
 
-*Created by **Ibrahim Memon** for the **Code with I.T** channel.*
+*Created by **Ibrahim Memon** for the [**Code with I.T**](https://www.youtube.com/@codewithi.t) channel.*
